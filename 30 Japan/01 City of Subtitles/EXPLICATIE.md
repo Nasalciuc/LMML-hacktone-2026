@@ -1,5 +1,7 @@
 # Japonia: City of Subtitles. Explicația completă
 
+> **Actualizare:** taskul e rezolvat, flag `SIGMOID_KAMI`. Soluția e în `README.md`. Documentul de mai jos e starea de dinainte de Hint 4 și rămâne ca istoric.
+
 Documentul explică taskul și tot ce s-a lucrat la el. E scris pentru un coleg care nu a făcut munca și trebuie să o poată explica unui mentor. Taskul **nu e rezolvat**. Prima jumătate e făcută și e de încredere: știm cine a făcut fiecare dintre cele 145 de poze nesemnate. A doua jumătate lipsește: cuvântul ascuns care dă flag-ul nu a fost găsit.
 
 ## Ce se pune pe site
