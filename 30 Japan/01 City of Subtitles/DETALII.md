@@ -1,5 +1,7 @@
 # City of Subtitles: camera attribution
 
+> **Update:** solved, flag `SIGMOID_KAMI`; see `README.md`. The notes below are from before Hint 4 and are kept as a record.
+
 Task (LMML 2026, Japan): 145 nameless photos (weeks 8-12) from six regulars. Attribute them from sensor noise
 (PRNU) using the 108 credited photos of weeks 1-7, find Toorisugari's, and recover the hidden word for
 `SIGMOID_<WORD>`. Week-13 hint: "The photos of a simple passer-by might know more than they show. Who knows,
